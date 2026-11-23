@@ -1,21 +1,8 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9d20f8&height=140&section=header"/>
-  
-  # About me / Sobre mim
-
-🇧🇷 Sou estudante de Análise e Desenvolvimento de Sistemas,apaixonado por aprender e enfrentar desafios em equipe. Tenho experiência em modelagem 3D com o Blender e utilizei o SCRUM em um projeto de iniciação científica. Busco constantemente aprimorar minhas habilidades e contribuir no desenvolvimento.
-
-🇺🇸 I am a student of Systems Analysis and Development, passionate about learning and tackling challenges as part of a team. I have experience in 3D modeling with Blender and have used SCRUM in a research project. I am constantly seeking to improve my skills and contribute to development.
-
 
 ## 🚀 | Learning / Aprendendo
 ![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
 ![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-black?style=for-the-badge&logo=mysql)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github)
-![Unity](https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white)
 ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
 ![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
 
