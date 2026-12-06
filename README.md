@@ -1,18 +1,16 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=9d20f8&height=140&section=header"/>
 
-## 🚀 | Learning / Aprendendo
-![Javascript](https://img.shields.io/badge/Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
-![Nodejs](https://img.shields.io/badge/Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
-![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
-
-<!--
-
-![Typescript](https://img.shields.io/badge/Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)
-![React](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
--->
+## 🛠️ | Tech I use / Tecnologias que uso
+![JavaScript](https://img.shields.io/badge/JavaScript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&labelColor=black&logo=html5&logoColor=E34F26)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&labelColor=black&logo=css&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&labelColor=black&logo=python&logoColor=FFD43B)
+![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)
+![WebGL](https://img.shields.io/badge/WebGL2-990000?style=for-the-badge&labelColor=black&logo=webgl&logoColor=white)
+![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&labelColor=black&logo=googlechrome&logoColor=4285F4)
+![Firefox Add-ons](https://img.shields.io/badge/Firefox_Add--ons-FF7139?style=for-the-badge&labelColor=black&logo=firefoxbrowser&logoColor=FF7139)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&labelColor=black&logo=blender&logoColor=F5792A)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D7?style=for-the-badge&labelColor=black&logo=vscodium&logoColor=0078D7)
 
 ## 🧩 | Browser extensions / Extensões de navegador
 
