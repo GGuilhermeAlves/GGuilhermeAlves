@@ -16,8 +16,7 @@
 
 ## 🧩 | Browser extensions / Extensões de navegador
 
-Small, focused, open-source extensions, each named after a species (or an eclipse) with its own pixel-art icon.<br>
-<sub>Extensões pequenas, focadas e de código aberto, cada uma com o nome de uma espécie (ou de um eclipse) e seu ícone em pixel art.</sub>
+Small, specific, open-source extensions.<br>
 
 <table>
 <tr>
